@@ -8,6 +8,7 @@ Built for listeners who keep local music libraries and want studio-grade speed/p
 ---
 
 ## Highlights
+## Screenshots
 
 * **Dual Time-Stretch & Pitch Engine:** Real-time independent speed and pitch control powered by **Sonic** and **Signalsmith** (with formant preservation).
 * **Adaptive Slowed + Reverb:** Analyzes track BPM to suggest musical slowdowns paired with **Plate / FDN reverb** (`RT60`, predelay, mix).
@@ -16,6 +17,15 @@ Built for listeners who keep local music libraries and want studio-grade speed/p
 * **Library & Utility Tools:** Compact customizable library, queue management, local tag/metadata editor (*Pulso Metadata*), smart cleanup, artwork tools, and WAV recorder.
 * **Portable Local Backups:** Export and restore playlists, favorites, and settings in a single `.pulsowave` file you fully control.
 * **Privacy by Design:** **0 network permissions** (no `INTERNET`, no `ACCESS_NETWORK_STATE`). Everything runs 100% on-device.
+* 
+## Screenshots
+
+<p align="center">
+  <img src="./screenshots/player.jpeg" width="220" alt="Player" />
+  <img src="./screenshots/presets.jpeg" width="220" alt="Presets and DSP" />
+  <img src="./screenshots/ambience.jpeg" width="220" alt="Procedural Ambiences" />
+  <img src="./screenshots/library.jpeg" width="220" alt="Compact Library" />
+</p>
 
 ---
 
